@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Student Grievance Management System
 ## MERN Stack | AI-Driven Full Stack Development (AI308B)
 
@@ -132,3 +133,6 @@ git push -u origin main
 - Subject: AI Driven Full Stack Development (AI308B)
 - Semester: B.Tech 4th Semester
 - Examination: MSE-2 (Blended), Even Sem 2025-26
+=======
+# project15
+>>>>>>> f1675a05b05e7d47026ece4455b5ab1ed5204e09
